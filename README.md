@@ -4,10 +4,11 @@ A free, browser-based prompt evaluator. Paste a system prompt, add your own test
 
 **[Open the app](https://litmiq.com/app)** · **[litmiq.com](https://litmiq.com)**
 
-The tool itself is free. OpenAI bills API usage to your key. Honest limits: OpenAI models only, no CI plugin, no scheduling, and no production monitoring. For merge gates and CLI workflows, use something like [Promptfoo](https://www.promptfoo.dev/) or [DeepEval](https://github.com/confident-ai/deepeval). Litmiq is for interactive, side-by-side checks.
+The tool itself is free. Providers bill API usage to your key. For merge gates and scheduled regression suites, use the open-source [litmiq-ci](https://github.com/litmiq/litmiq-ci) CLI, GitHub Action, and MCP connector (you bring your own keys). Litmiq is still primarily an interactive, side-by-side check in the browser.
 
 ## Repositories
 
+- [litmiq-ci](https://github.com/litmiq/litmiq-ci) — CLI, GitHub Action (`litmiq/litmiq-ci@v1`) and MCP connector for regression suites. No dependencies; you bring your own provider keys.
 - [openai-evals-converter](https://github.com/litmiq/openai-evals-converter) — export OpenAI Platform Evals (scheduled shutdown 30 November 2026) and convert them to Promptfoo YAML, CSV, or a Litmiq suite. Guide: [migrate-from-openai-evals](https://litmiq.com/migrate-from-openai-evals)
 - [llm-reliability-benchmark](https://github.com/litmiq/llm-reliability-benchmark) — CC BY 4.0 dataset for the [LLM Reliability Benchmark 2026](https://litmiq.com/llm-reliability-benchmark) (12 open models, 40 deterministic tests, measured 12 November 2026)
 
