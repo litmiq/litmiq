@@ -1,24 +1,21 @@
 # Litmiq
 
-A free, browser-based prompt evaluator. Paste a system prompt, add your own test cases, compare OpenAI model outputs side by side, and score them with a per-metric LLM judge. No signup. You bring your own OpenAI key; it stays in the browser and is sent only to OpenAI.
+Litmiq is a free security scanner for MCP servers and AI agents. It runs static analysis on public GitHub repositories, grades them from A+ to F, and publishes a scorecard with the review signals it found.
 
-**[Open the app](https://litmiq.com/app)** · **[litmiq.com](https://litmiq.com)**
+**[Scan a repository](https://litmiq.com/)** · **[Security Index](https://litmiq.com/directory/)** · **[litmiq.com](https://litmiq.com)**
 
-The tool itself is free. Providers bill API usage to your key. For merge gates and scheduled regression suites, use the open-source [litmiq-ci](https://github.com/litmiq/litmiq-ci) CLI, GitHub Action, and MCP connector (you bring your own keys). Litmiq is still primarily an interactive, side-by-side check in the browser.
+Findings are pattern-based review signals for human review, not proof of exploitability and not a certification.
 
-## Repositories
+## Projects
 
-- [litmiq-ci](https://github.com/litmiq/litmiq-ci) — CLI, GitHub Action (`litmiq/litmiq-ci@v1`) and MCP connector for regression suites. No dependencies; you bring your own provider keys.
-- [openai-evals-converter](https://github.com/litmiq/openai-evals-converter) — export OpenAI Platform Evals (scheduled shutdown 30 November 2026) and convert them to Promptfoo YAML, CSV, or a Litmiq suite. Guide: [migrate-from-openai-evals](https://litmiq.com/migrate-from-openai-evals)
-- [llm-reliability-benchmark](https://github.com/litmiq/llm-reliability-benchmark) — CC BY 4.0 dataset for the [LLM Reliability Benchmark 2026](https://litmiq.com/llm-reliability-benchmark) (12 open models, 40 deterministic tests, measured 12 November 2026)
+- [mcp-security-scanner](https://github.com/litmiq/mcp-security-scanner): MIT-licensed static security scanner, CLI and GitHub Action for MCP servers and AI agents. It fails CI when the score drops below a threshold. Docs: [GitHub Action](https://litmiq.com/github-action/).
+- [llm-reliability-benchmark](https://github.com/litmiq/llm-reliability-benchmark): CC BY 4.0 dataset from the earlier LLM Reliability Benchmark 2026 (12 open models, 40 deterministic tests, measured 12 November 2026).
 
-## Other public data
+## Resources
 
-Released on the site under CC BY 4.0, with source files on each page:
-
-- [AI Chatbot Failures 2026](https://litmiq.com/ai-chatbot-failures) — 61 verified customer-support incidents
-- [State of LLM API Pricing 2026](https://litmiq.com/llm-api-pricing) — 81-model snapshot
-- [Model deprecation tracker](https://litmiq.com/model-deprecation-tracker) — OpenAI, Anthropic, and Google dates as of 13 November 2026
+- [2026 MCP and AI Agent Security Benchmark](https://litmiq.com/report/mcp-security-2026/)
+- [MCP Server Security Checklist](https://litmiq.com/mcp-security-checklist/)
+- [Litmiq MCP Security Server](https://litmiq.com/mcp): remote MCP server at `https://litmiq.com/api/mcp`, no API key needed
 
 ## Contact
 
